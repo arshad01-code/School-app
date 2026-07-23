@@ -1,5 +1,0 @@
-# Documentation output (if generated)
-docs/build/
-
-# Node (only if we ever add frontend tooling)
-node_modules/
